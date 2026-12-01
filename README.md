@@ -2060,5 +2060,174 @@ Faculty Salary: 30000
 **Inheritance In Python**
 
 
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...
+... netflix=OTTSubscription(121212,'monthly',1000)
+... netflix.plan
+... netflix.subscribe()
+...
+Subscriber with 121212 id subscribed to the monthly plan
+
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...
+... netflix=OTTSubscription(121212,'monthly',1000)
+... netflix.plan
+
+...
+'monthly'
+
+
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...
+... netflix=OTTSubscription(121212,'monthly',1000)
+... netflix.plan
+... netflix.unsubscribe()
+...
+Subscriber with 121212 id Unsubscribed to the monthly plan
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...
+... netflix=OTTSubscription(121212,'monthly',1000)
+... netflix.plan
+... netflix.subscribe()
+... netflix.unsubscribe()
+...
+Subscriber with 121212 id subscribed to the monthly plan
+Subscriber with 121212 id Unsubscribed to the monthly plan
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscriptio_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.total_payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+... class PremiumSubscription(OTTSubscription):
+...     def __init__ (self,subscription_id,plan,total_payment,screens):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...         self.max_screens=screens
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...     def set_max_screens(self,screens):
+...         self.max_screens=screens
+...         print(f"maximum screen set to {self.max_screens} in Premium plan")
+...
+... netflix = PremiumSubscription("123456","monthly",1,1200)
+... netflix.subscribe()
+... netflix.set_max_screens(4)
+...
+Subscriber with 123456 id subscribed to the monthly plan
+maximum screen set to 4 in Premium plan
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.total_payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+... class PremiumSubscription(OTTSubscription):
+...     def __init__ (self,subscription_id,plan,total_payment,screens):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...         self.max_screens=screens
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...     def set_max_screens(self,screens):
+...         self.max_screens=screens
+...         print(f"maximum screen set to {self.max_screens} in Premium plan")
+...
+... myott=OTTSubscription("142536","quater",100)
+... myott.plan
+...
+'quater'
+
+>>> class OTTSubscription:
+...     def __init__ (self, subscription_id ,plan,total_payment):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.total_payment=total_payment
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+... class PremiumSubscription(OTTSubscription):
+...     def __init__ (self,subscription_id,plan,total_payment,screens):
+...         self.id=subscription_id
+...         self.plan=plan
+...         self.payment=total_payment
+...         self.max_screens=screens
+...     def subscribe(self):
+...         print(f"Subscriber with {self.id} id subscribed to the {self.plan} plan")
+...     def unsubscribe(self):
+...         print(f"Subscriber with {self.id} id Unsubscribed to the {self.plan} plan")
+...     def set_max_screens(self,screens):
+...         self.max_screens=screens
+...         print(f"maximum screen set to {self.max_screens} in Premium plan")
+...
+... myott=OTTSubscription("142536","quater",100) ## Parent Class
+... myott.set_max_screens(2) ## Child Class Not Access
+...
+Traceback (most recent call last):
+  File "<python-input-27>", line 26, in <module>
+    myott.set_max_screens(2)
+    ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'OTTSubscription' object has no attribute 'set_max_screens'
+>>>
+
+
+
 
 
