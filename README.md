@@ -2229,5 +2229,355 @@ AttributeError: 'OTTSubscription' object has no attribute 'set_max_screens'
 
 
 
+**Generators in Python | Yield Function in Python With Execution**
+>>> def creater():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         list.append(i)
+...         i+=1
+...     return list
+...
+>>> def creater():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         list.append(i)
+...         i+=1
+...     return list
+...
+... print(creater())
+...
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+>>> numbers=list(range(1,201))
+>>> print(numbers)
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+>>> import sys
+... def creater():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         list.append(i)
+...         i+=1
+...     return list
+...
+... print(creater())
+... z=sys.getsizeof(list)
+... print("Size Of :",z)
+...
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+Size Of : 416
+>>> import sys
+... def creater():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         list.append(i)
+...         i+=1
+...     return list
+...
+... print(creater())
+... z=sys.getsizeof(list)
+... print("Size Of :",z)
+... print([num+10 for num in creater()])
+...
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+Size Of : 416
+[11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210]
+>>> import sys
+... def creater1():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         yield i
+...         i+=1
+...     return list
+... print(creater1())
+... x=creater1()
+... print(next(x))
+...
+<generator object creater1 at 0x000001769E500D40>
+1
+>>> import sys
+... def creater1():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         yield i
+...         i+=1
+...     return list
+... print(creater1())
+... x=creater1()
+... print(next(x))
+...
+<generator object creater1 at 0x000001769F033100>
+1
+>>> import sys
+... def creater1():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         yield i
+...         i+=1
+...     return list
+... print(creater1())
+... x=creater1()
+... print(next(x))
+... print(next(x))
+... print(next(x))
+... print(next(x))
+... print(next(x))
+...
+<generator object creater1 at 0x000001769F0C01E0>
+1
+2
+3
+4
+5
+>>> import sys
+... def creater1():
+...     list=[]
+...     i=1
+...     while i<=200:
+...         yield i
+...         i+=1
+...     return list
+... print(creater1())
+... x=creater1()
+... print(next(x))
+... print(next(x))
+... print(next(x))
+... print(next(x))
+... print(next(x))
+... print(list(x))
+...
+<generator object creater1 at 0x000001769F0C05F0>
+1
+2
+3
+4
+5
+[6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200]
+
+**Append(), Extend() , Add() , Update() in Python With Excution**
 
 
+>>> x=[1,2,3]
+>>> print(x)
+[1, 2, 3]
+>>> x.append(100)
+>>> print(x)
+[1, 2, 3, 100]
+>>> x.append(100,200)
+Traceback (most recent call last):
+  File "<python-input-17>", line 1, in <module>
+    x.append(100,200)
+    ~~~~~~~~^^^^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+>>> x.append([100,200])
+>>> print(x)
+[1, 2, 3, [100, 200]]
+>>> x.extend([100,200])
+>>> print(x)
+[1, 2, 3, [100, 200], 100, 200]
+>>> y=[1,2,3]
+>>>
+>>> y.extend([100,200])
+>>> print(x)
+[1, 2, 3, [100, 200], 100, 200]
+>>> print(y)
+[1, 2, 3, 100, 200]
+>>>
+>>>
+>>> set1={10,20,30}
+>>> ##Adding a single element
+>>> set1.add(40)
+>>> print(set1)
+{40, 10, 20, 30}
+>>> set1={10,20,30}
+>>> set1.add(40)
+>>> ##Double Value Not Considerd
+>>> print(set1)
+{40, 10, 20, 30}
+>>> set1.update({50,60})
+>>> print(set1)
+{50, 20, 40, 10, 60, 30}
+
+**Map() & Filter() in Python With Execution**
+
+
+>>> def grade(marks):
+...     if marks >=90:
+...         return 'A'
+...     elif 80 <= marks <90:
+...         return 'B'
+...     elif 70 <= marks <80:
+...         return 'C'
+...     elif 60 <= marks <70:
+...         return 'D'
+...     else:
+...         return 'F'
+... grades = map(grade ,marks)
+... print("Grades:",next(grades))
+... print("Grades:",next(grades))
+... print("Grades:",next(grades))
+... print("Grades:",next(grades))
+...
+Grades: C
+Grades: A
+Grades: D
+Grades: B
+>>> def grade(marks):
+...     if marks >=90:
+...         return 'A'
+...     elif 80 <= marks <90:
+...         return 'B'
+...     elif 70 <= marks <80:
+...         return 'C'
+...     elif 60 <= marks <70:
+...         return 'D'
+...     else:
+...         return 'F'
+... grades = map(grade ,marks)
+... print("Grades:",list(grades))
+...
+Grades: ['C', 'A', 'D', 'B', 'F']
+>>> def grade(marks):
+...     if marks >=90:
+...         return 'A'
+...     elif 80 <= marks <90:
+...         return 'B'
+...     elif 70 <= marks <80:
+...         return 'C'
+...     elif 60 <= marks <70:
+...         return 'D'
+...     else:
+...         return 'F'
+... grades = map(grade ,marks)
+... print("Exam Scores:",marks)
+... print("Grades:",list(grades))
+...
+Exam Scores: [77, 97, 64, 85, 55]
+Grades: ['C', 'A', 'D', 'B', 'F']
+
+>>> def grade(marks):
+...     if marks >=90:
+...         return 'A'
+...     elif 80 <= marks <90:
+...         return 'B'
+...     elif 70 <= marks <80:
+...         return 'C'
+...     elif 60 <= marks <70:
+...         return 'D'
+...     else:
+...         return 'F'
+... grades = list(map(grade ,marks))
+... print("Exam Scores:",marks)
+... print("Grades:",(grades))
+...
+Exam Scores: [77, 97, 64, 85, 55]
+Grades: ['C', 'A', 'D', 'B', 'F']
+
+
+>>> marks = [77,97,64,85,55]
+>>> def failing(score):
+...     return score < 60
+... result = filter(failing, marks)
+... print("Failing scores:",list(result))
+...
+Failing scores: [55]
+>>> marks = [77,97,64,85,55,30,59,60]
+>>> def failing(score):
+...     return score < 60
+... result = filter(failing, marks)
+... print("Failing scores:",list(result))
+...
+Failing scores: [55, 30, 59]
+
+
+
+**Lambda () Function**
+
+ def even(x):
+...     return x%2 == 0
+... evens = list(filter(even,numbers))
+... print("Even Numbers:",evens)
+...
+Even Numbers: [20, 40, 60, 80, 100]
+>>> def even(x):
+...     return x%2 == 0
+... evens = list(filter(lambda x: x%2 == 0 and x>50 ,numbers))
+... print("Even Numbers:",evens)
+...
+Even Numbers: [60, 80, 100]
+
+
+>>> numbers = [11,20,31,40,51,60,71,80,91,100]
+>>> evens = list(filter(lambda x: x%2 == 0 and x>50 ,numbers))
+... print("Even Numbers:",evens)
+...
+Even Numbers: [60, 80, 100]
+
+
+>>> evens = list(filter(lambda x: x%2 == 0 and x>0 ,numbers))
+... print("Even Numbers:",evens)
+...
+Even Numbers: [20, 40, 60, 80, 100]
+
+
+>>> evens = list(filter(lambda x: x%2 == 0 and x>0 ,numbers))
+... print("Even Numbers:",evens)
+...
+Even Numbers: [20, 40, 60, 80, 100]
+>>>
+>>>
+>>> city =['jaipur','kota','chandigarh','delhi','Muzaffarpur']
+>>> def length(city):
+...     return len(city)
+... sort = sorted(city,key=length)
+... print('Sorted words by length:',sort)
+...
+Sorted words by length: ['kota', 'delhi', 'jaipur', 'chandigarh', 'Muzaffarpur']
+>>> city =['jaipur','kota','chandigarh','delhi','Muzaffarpur']
+>>> sort = sorted(city,key=lambda x: ;len(x))print('Sorted words by length:',sort)
+  File "<python-input-78>", line 1
+    sort = sorted(city,key=lambda x: ;len(x))print('Sorted words by length:',sort)
+                                     ^
+SyntaxError: invalid syntax
+>>> city =['jaipur','kota','chandigarh','delhi','Muzaffarpur']
+>>> sort = sorted(city,key=lambda x: ;len(x))print('Sorted words by length:',sort)
+  File "<python-input-80>", line 1
+    sort = sorted(city,key=lambda x: ;len(x))print('Sorted words by length:',sort)
+                                     ^
+SyntaxError: invalid syntax
+>>> city =['jaipur','kota','chandigarh','delhi','Muzaffarpur']
+>>>
+... sort = sorted(city,key=lambda x: ;len(x))
+... print('Sorted words by length:',sort)
+...
+  File "<python-input-82>", line 2
+    sort = sorted(city,key=lambda x: ;len(x))
+                                     ^
+SyntaxError: invalid syntax
+>>> city =['jaipur','kota','chandigarh','delhi','Muzaffarpur']
+>>>
+... sort = sorted(city,key=lambda x: len(x))
+... print('Sorted words by length:',sort)
+...
+Sorted words by length: ['kota', 'delhi', 'jaipur', 'chandigarh', 'Muzaffarpur']
+>>> sort = sorted(city,key=lambda x: len(x),reverse=true)
+... print('Sorted words by length:',sort)
+...
+Traceback (most recent call last):
+  File "<python-input-85>", line 1, in <module>
+    sort = sorted(city,key=lambda x: len(x),reverse=true)
+                                                    ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?
+>>> sort = sorted(city,key=lambda x: len(x),reverse=True)
+... print('Sorted words by length:',sort)
+...
+Sorted words by length: ['Muzaffarpur', 'chandigarh', 'jaipur', 'delhi', 'kota']
+
+
+
+**Queue In Python**
