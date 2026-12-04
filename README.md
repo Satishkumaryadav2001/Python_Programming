@@ -2581,3 +2581,140 @@ Sorted words by length: ['Muzaffarpur', 'chandigarh', 'jaipur', 'delhi', 'kota']
 
 
 **Queue In Python**
+
+>>> class queue:
+...     def __init__(self):
+...         self.values=[]
+...     def enqueue(self,x):
+...         self.values.append(x)
+...     def dequeue(self):
+...         front=self.values[0]
+...         self.values = self.values[1:]
+...         return front
+... q1=queue()
+... q1.enqueue(10)
+... q1.enqueue(20)
+... q1.enqueue(30)
+... q1.enqueue(40)
+... print(q1.values)
+... print("Element Enqueue:")
+... q1.enqueue(50)
+... print(q1.values)
+... print("First Element Dequeue:",q1.dequeue())
+... print('Second Element Dequeue:',q1.dequeue())
+... print(q1.values)
+...
+[10, 20, 30, 40]
+Element Enqueue:
+[10, 20, 30, 40, 50]
+First Element Dequeue: 10
+Second Element Dequeue: 20
+[30, 40, 50]
+
+**Stack IN Python**
+
+>>> class stack:
+...     def __init__(self):
+...         self.values=[]
+...     def push(self,x):
+...         self.values=[x]+self.values
+...     def pop(self):
+...         return self.values.pop(0)
+... s=stack()
+... s.push(10)
+... s.push(20)
+... s.push(30)
+... s.push(40)
+... print("Push The Element One by One -:- ")
+... print(s.values)
+... s.pop()
+... s.pop()
+... print("Pop The Element One by One -:- ")
+... print(s.values)
+...
+Push The Element One by One -:-
+[40, 30, 20, 10]
+Pop The Element One by One -:-
+[20, 10]
+
+
+**Decorator in Python**
+**Decorator is a function that takes another function as argument and returns a function.**
+
+>>> def decorator(func):
+...     def wrapper():
+...         print('Transaction initiated')
+...         func()
+...         print('Transaction Completed')
+...     return wrapper
+... def hello():
+...     print('....Executing all steps of Transaction....')
+... hello1=decorator(hello)
+... hello1()
+...
+Transaction initiated
+....Executing all steps of Transaction....
+Transaction Completed
+
+
+>>> def decorator(func):
+...     def wrapper():
+...         print('Transaction initiated')
+...         func()
+...         print('Transaction Completed')
+...     return wrapper
+... @decorator
+... def hello():
+...     print('....Executing all steps of Transaction....')
+... hello()
+...
+Transaction initiated
+....Executing all steps of Transaction....
+Transaction Completed
+
+
+**List & Dictionary Comprehension in Python**
+
+>>> list= []
+>>> for i in range(15):
+...     if i%2==0:
+...         list.append(i)
+... print(list)
+...
+[0, 2, 4, 6, 8, 10, 12, 14]
+
+
+>>> list1=[i for i in range(15) if i%2==0]
+>>> print(list1)
+[0, 2, 4, 6, 8, 10, 12, 14]
+>>>
+>>> 
+>>> list1=[i*i for i in range(15) if i%2==0]
+>>> print(list1)
+[0, 4, 16, 36, 64, 100, 144, 196]
+>>>
+>>> **{expression for item in iterable if condition}**
+>>>
+>>> 
+>>> list1=[i**2 for i in range(15) if i%2==0]
+>>> print(list1)
+[0, 4, 16, 36, 64, 100, 144, 196]
+>>>
+>>>
+>>>
+>>> dict={}
+>>> for i in range(10):
+...     if i%2==0:
+...         dict[i]=i*i
+... print(dict)
+...
+{0: 0, 2: 4, 4: 16, 6: 36, 8: 64}
+>>> 
+>>> **{Key : valuue for item initerable if condition}**
+>>> 
+>>> dict1={i:i*i for i in range(10) if i%2==0}
+>>> print(dict1)
+{0: 0, 2: 4, 4: 16, 6: 36, 8: 64}
+
+
+**Execution Time of Python**
