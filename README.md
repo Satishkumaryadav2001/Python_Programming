@@ -2718,3 +2718,115 @@ Transaction Completed
 
 
 **Execution Time of Python**
+
+>>> import statistics
+>>> import time
+>>> start_time = time.time()
+>>>
+>>>
+>>> data =[200000,5000,600000,4545789,200000,343421,50000]
+>>>
+>>> mean_value=statistics.mean(data)
+>>> median_value=statistics.median(data)
+>>> mode_value=statistics.mode(data)
+>>>
+>>> print(f"Mean: {mean_value}")
+Mean: 849172.8571428572
+>>> print(f"Median: {median_value}")
+Median: 200000
+>>> print(f"Mode: {mode_value}")
+Mode: 200000
+>>> end_time=time.time()
+>>> total_time=end_time-start_time
+>>> print(f"Total time taken:{total_time} seconds")
+Total time taken:379.7839069366455 seconds
+
+
+**Python code for Mean,Median,Mode,SD,Variance and Range**
+
+
+>>> import statistics as stat
+>>> data=[2,3,4,5,8,9,32]
+
+>>> meanval=stat.mean(data)
+ >>> print("Mean Value:",meanval)
+Mean Value: 9
+
+>>> med_val=stat.median(data)
+>>> print("Median Value:",med_val)
+Median Value: 5
+
+>>> mod_val=stat.mode(data)
+>>> print("Mode Value:",mod_val)
+Mode Value: 2
+
+
+>>> var_val=stat.variance(data)
+>>> print("Varinance Value:",var_val)
+Varinance Value: 109.33333333333333
+
+>>> sd_val=stat.stdev(data)
+>>> print(" Sd_Value:",sd_val)
+ Sd_Value: 10.456258094238748
+
+
+**Nanespace in Python**
+
+**It is a container that hold a set of identifiersn (such as variable names, function names, class names ) and their corresponding objects (such as values,function ,instances of classes).**
+
+**Types**
+**Local Namespace(within a function)**
+**Global Namespace(top level of a module or script)**
+**Built-in Namespace(built-in function ,types and exceptions)**
+**Module Namespace (function within Module)**
+**class Namespace(contains attributes and methods)**
+
+>>> global_var=100
+>>> def my_function():
+...     local_var=200
+...     print(local_var,global_var)
+... my_function()
+...
+200 100
+>>> def my_function():
+...     local_var=200
+...     print(global_var,local_var)
+... my_function()
+...
+100 200
+
+
+
+
+
+**Module In Python**
+
+**a module is a file containing Python definitions and statements.**
+**Provide Proper Organization**
+**Code reusability**
+**Namespace Management**
+**Encapsulation**
+
+
+
+>>> def add(x, y):
+...     return x+y
+... def subtract(x ,y):
+...     return x-y
+... def multiply(x,y):
+...     return x*y
+... def divide(x ,y):
+...     if y!=0:
+...         return x/y
+...     else:
+...         return "Cannot divide by zero"
+
+import calculator
+
+print("Addition of 5 and 4 is :",calculator.add(5,4))
+print("Subtraction of 7 and 2 is :",calculator.subtract(7,2))
+print("Multiplication of 3 and 4 is :",calculator.multiply(3,4))
+print("Division of 12 and 10 is :",calculator.divide(12,10))
+
+**Not Excution**
+
